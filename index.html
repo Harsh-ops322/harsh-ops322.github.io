@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harsh Singh | Forward Deployed AI Engineer – agents shipped into client systems</title>
+<meta name="description" content="Harsh Singh is a forward deployed AI engineer in Bengaluru. He takes LLM agents into client systems, including legacy ERPs with no API, and ships them with evals, tests and the FastAPI and AWS backends around them.">
+<meta name="theme-color" content="#f5f1ea">
+<meta property="og:title" content="Harsh Singh | Forward Deployed AI Engineer">
+<meta property="og:description" content="Embeds with a client, learns the real process, and ships the agent into their systems. Document intake, bookkeeping, software testing and agent security.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300..800&family=Alex+Brush&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/styles.css">
+<script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="announce" id="announce">
+  <p>Open to Forward Deployed Engineer and AI Engineer roles. <a href="#contact">Get in touch</a> <span aria-hidden="true">→</span></p>
+  <button type="button" class="announce-close" id="announceClose" aria-label="Dismiss announcement">×</button>
+</div>
+
+<header class="nav" id="top">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top" aria-label="Harsh Singh, home">
+      <span class="logo-main">Harsh</span>
+      <span class="logo-script">Singh</span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Primary">
+      <a href="#approach">Approach</a>
+      <a href="#work">Client work</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#about">About</a>
+    </nav>
+    <a class="btn btn-ink nav-cta" href="#contact">Get in touch</a>
+    <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero wrap">
+  <div class="hero-copy">
+    <p class="eyebrow reveal">Harsh Singh · Forward Deployed AI Engineer · Bengaluru</p>
+    <h1 class="hero-title reveal">
+      AI agents that do the work behind the work, in
+      <span class="rotator" id="rotator" aria-live="off"><span class="rotator-word">document intake</span></span>
+    </h1>
+    <p class="hero-lede reveal">
+      I go into a client's real process, including the legacy ERP with no API and the mailbox nobody
+      wants to read, and ship an LLM system that is gated by evals, covered by tests and safe to leave
+      running. I build the FastAPI, PostgreSQL and AWS backends around it too. I'm an Associate AI Developer
+      at Omnithrive Technologies, working on live client engagements.
+    </p>
+    <div class="hero-actions reveal">
+      <a class="btn btn-ink" href="#projects">See projects <span aria-hidden="true">→</span></a>
+      <a class="btn btn-ghost" href="assets/Harsh_Singh_AI_Engineer_Resume.pdf" download>Download CV</a>
+      <a class="text-link" href="https://github.com/harshrty" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+  <aside class="flow reveal" aria-label="Illustration of how a request moves through an intake agent">
+    <div class="code-bar">
+      <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="code-name">intake-agent · illustrative run</span>
+    </div>
+    <ol class="flow-steps">
+      <li class="ok"><span>inbox.new</span><em>request arrives by email</em></li>
+      <li class="ok"><span>classify</span><em>rules, then AI, then a second check</em></li>
+      <li class="ok"><span>extract</span><em>email and attachments, with evidence</em></li>
+      <li class="ok"><span>validate</span><em>complete, or sent back</em></li>
+      <li class="ok"><span>write job</span><em>exactly once, never twice</em></li>
+      <li class="hold"><span>unclear input</span><em>held for a person</em></li>
+    </ol>
+  </aside>
+</section>
+
+<section class="tools wrap reveal" aria-label="Tools I build with">
+  <p class="tools-label">Tools I build with</p>
+  <ul class="tools-list">
+    <li>Python</li><li>FastAPI</li><li>LangGraph</li><li>Claude API</li><li>OpenAI</li><li>MCP</li>
+    <li>TypeScript</li><li>NestJS</li><li>React</li><li>PostgreSQL</li><li>AWS</li><li>Docker</li>
+  </ul>
+</section>
+
+<section class="section wrap" id="approach">
+  <div class="split reveal">
+    <div class="split-copy">
+      <p class="kicker">Build</p>
+      <h2>Take a manual process and put an agent on it.</h2>
+      <p>
+        I map how the work actually moves, then build the agent and the backend around it: the APIs, the
+        auth, the queues and the integrations with systems that have no API. Security is part of the
+        design, not an add-on. That is why I wrote a zero-trust library for agents that call tools.
+      </p>
+      <a class="text-link" href="#projects">Browse the projects <span aria-hidden="true">→</span></a>
+    </div>
+    <figure class="code-card" aria-label="Code sample from the zt_guard library">
+      <figcaption class="code-bar">
+        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="code-name">zt_guard · quickstart</span>
+      </figcaption>
+<pre><code><span class="ln">1</span><span class="k">from</span> zt_guard <span class="k">import</span> <span class="f">Guard</span>, <span class="f">ToolSpec</span>
+<span class="ln">2</span>
+<span class="ln">3</span>guard = <span class="f">Guard</span>(
+<span class="ln">4</span>    tools=[<span class="f">ToolSpec</span>(...)],
+<span class="ln">5</span>    policy={<span class="s">"roles"</span>: {<span class="s">"support"</span>: {
+<span class="ln">6</span>        <span class="s">"tools"</span>: {<span class="s">"refund"</span>: {<span class="s">"max_amount"</span>: <span class="n">100</span>}}
+<span class="ln">7</span>    }}},
+<span class="ln">8</span>)
+<span class="ln">9</span>
+<span class="ln">10</span>verdict = <span class="k">await</span> guard.<span class="f">scan</span>(user_text)
+<span class="ln">11</span>outcome = <span class="k">await</span> guard.<span class="f">run</span>(
+<span class="ln">12</span>    <span class="s">"support"</span>, <span class="s">"refund"</span>, {<span class="s">"order_id"</span>: <span class="n">1</span>, <span class="s">"amount"</span>: <span class="n">50</span>}
+<span class="ln">13</span>)</code></pre>
+    </figure>
+  </div>
+
+  <div class="split split-flip reveal">
+    <div class="split-copy">
+      <p class="kicker">Prove it</p>
+      <h2>An agent is only useful if you can trust it.</h2>
+      <p>
+        I gate extraction on golden-set evals, write tests for the awkward cases and make anything
+        uncertain go to a person instead of guessing. The numbers here are from shipped work and from my
+        own attack suite, including the attacks it misses.
+      </p>
+      <a class="text-link" href="#work">See the client work <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="health" role="group" aria-label="Build health">
+      <div class="health-head">
+        <span>Build health</span>
+        <span class="health-sub">From shipped work</span>
+      </div>
+      <ul class="health-list">
+        <li>
+          <p class="health-label"><i class="dot" aria-hidden="true"></i>Document intake · extraction evals</p>
+          <p>20 golden cases × 10 runs · 0 critical errors · 100% precision · 93% recall</p>
+        </li>
+        <li>
+          <p class="health-label"><i class="dot" aria-hidden="true"></i>Document intake · bulk run</p>
+          <p>2,283 emails processed in 37 minutes · 0 failures</p>
+        </li>
+        <li>
+          <p class="health-label"><i class="dot" aria-hidden="true"></i>Document intake · test suite</p>
+          <p>2,700+ automated tests · exactly-once job writes</p>
+        </li>
+        <li>
+          <p class="health-label"><i class="dot" aria-hidden="true"></i>zt-guard · attack suite</p>
+          <p>79 cases in CI · rules catch 22 of 28 malicious prompts · policy and approval hold when the scan misses</p>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="statement wrap reveal">
+  <p>
+    Back-office work disappears into inboxes, spreadsheets and legacy systems. I build
+    <em>AI systems</em> that take it on and leave the judgement calls with people.
+  </p>
+</section>
+
+<section class="numbers wrap" aria-labelledby="numbersTitle">
+  <div class="numbers-head reveal">
+    <p class="kicker">Results</p>
+    <h2 id="numbersTitle">What the work did to the numbers</h2>
+    <p class="muted">Measured on shipped client work and my own open projects.</p>
+  </div>
+  <dl class="stats reveal">
+    <div class="stat"><dt>emails processed in one run</dt><dd>2,283</dd><p>in 37 minutes, with zero failures (document intake)</p></div>
+    <div class="stat"><dt>faster company provisioning</dt><dd>58%</dd><p>78 s down to 33 s (ThreeClouds)</p></div>
+    <div class="stat"><dt>languages in Descry's code graph</dt><dd>22</dd><p>through one shared adapter interface</p></div>
+    <div class="stat"><dt>API routers closed to cross-tenant access</dt><dd>3</dd><p>plus an ID-reuse data leak fixed (ThreeClouds)</p></div>
+  </dl>
+</section>
+
+<section class="section wrap" id="work">
+  <div class="section-head reveal">
+    <p class="kicker">Client work</p>
+    <h2>Selected engagements</h2>
+    <p class="muted">Client names and repositories are private. I can walk through the design and the code in an interview.</p>
+  </div>
+  <div class="cards">
+    <article class="card reveal">
+      <p class="card-meta">Omnithrive Technologies · UK commercial-vehicle repair client</p>
+      <h3>AI document-intake automation</h3>
+      <ul class="ticks">
+        <li>Turns emailed service requests in 8+ formats into jobs in a legacy ERP that has no API.</li>
+        <li>Evidence-grounded extraction on the Claude API, gated by evals: 0 critical errors, 100% precision, 93% recall.</li>
+        <li>2,283 emails in 37 minutes with zero failures, 2,700+ tests, exactly-once job writes and human review of unreadable input.</li>
+      </ul>
+      <p class="chips"><span>Python</span><span>Claude API</span><span>Evals</span><span>Legacy ERP</span></p>
+    </article>
+    <article class="card reveal">
+      <p class="card-meta">Omnithrive Technologies · UK client · orders mailbox</p>
+      <h3>Works-order intake agent</h3>
+      <ul class="ticks">
+        <li>Reads an orders mailbox and raises each works order as a job in the client's job system.</li>
+        <li>Classifies with rules first, then AI, then a second AI check before anything is ignored. Reads the email and its PDF, Word and Excel attachments.</li>
+        <li>Holds anything uncertain for a person. Dry-run by default, duplicate checks, a pause switch and a dashboard showing what happened to every email.</li>
+      </ul>
+      <p class="chips"><span>TypeScript</span><span>NestJS</span><span>Claude API</span><span>MongoDB</span></p>
+    </article>
+    <article class="card reveal">
+      <p class="card-meta">Omnithrive Technologies · Cyprus-based client</p>
+      <h3>ThreeClouds – AI bookkeeping SaaS</h3>
+      <ul class="ticks">
+        <li>FastAPI services on an Odoo ERP integration for onboarding, KYC, financial reports and bank-feed sync. Company provisioning went from 78 s to 33 s.</li>
+        <li>Closed cross-tenant data access on 3 API routers and fixed an ID-reuse bug that exposed deleted companies' documents to new customers.</li>
+        <li>Designed the app-wide access model on AWS Cognito (OAuth, MFA). Moved the backend to ECS Fargate with AWS CDK and gated dev, preprod and prod CI/CD.</li>
+      </ul>
+      <p class="chips"><span>FastAPI</span><span>Odoo</span><span>AWS Cognito</span><span>ECS Fargate</span><span>CDK</span></p>
+    </article>
+    <article class="card reveal">
+      <p class="card-meta">Freelance · Outist · Jul–Aug 2026</p>
+      <h3>Sherpa – AI travel-proposal platform</h3>
+      <ul class="ticks">
+        <li>Agentic itinerary-generation pipeline on LangGraph and OpenAI with structured outputs.</li>
+        <li>Multi-tenant FastAPI and PostgreSQL backend with JWT and role-based access.</li>
+        <li>Fixed recurring generation failures and mid-stream connection drops by tuning the async PostgreSQL connection pool.</li>
+      </ul>
+      <p class="chips"><span>LangGraph</span><span>OpenAI</span><span>FastAPI</span><span>PostgreSQL</span></p>
+    </article>
+  </div>
+</section>
+
+<section class="section wrap" id="projects">
+  <div class="section-head reveal">
+    <p class="kicker">Projects</p>
+    <h2>Things I built on my own</h2>
+    <p class="muted">Every link below is public.</p>
+  </div>
+
+  <div class="filters reveal" role="group" aria-label="Filter projects">
+    <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All</button>
+    <button type="button" class="filter" data-filter="agents" aria-pressed="false">AI agents</button>
+    <button type="button" class="filter" data-filter="backend" aria-pressed="false">Backend</button>
+    <button type="button" class="filter" data-filter="fullstack" aria-pressed="false">Full-stack</button>
+    <button type="button" class="filter" data-filter="data" aria-pressed="false">Data and MLOps</button>
+  </div>
+
+  <div class="projects" id="projectGrid">
+
+    <article class="project project-feature reveal" data-cat="agents backend">
+      <div class="project-top">
+        <p class="card-meta">Python library · Nov 2026 – present</p>
+        <h3>Zero-Trust Agentic Gateway</h3>
+        <p>
+          A security layer for AI agents that call tools. <code>zt_guard</code> adds login, injection scanning,
+          deny-by-default tool policy and human approval, so a tricked model still cannot do damage. A
+          reference gateway is built on it with FastAPI, LangGraph, Keycloak, Postgres sessions and an approver page.
+        </p>
+      </div>
+      <div class="project-foot">
+        <ul class="ticks">
+          <li>102 tests and a 79-case attack suite in CI.</li>
+          <li>Offline rules catch 22 of 28 malicious prompts and wrongly block 1 of 12 benign ones. The misses are listed as known gaps.</li>
+        </ul>
+        <p class="chips"><span>Python</span><span>FastAPI</span><span>LangGraph</span><span>Keycloak</span><span>Docker</span><span>Prometheus</span></p>
+        <p class="links"><a href="https://github.com/Harsh-ops322/zero-trust-agentic-gateway" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></p>
+      </div>
+    </article>
+
+    <article class="project project-feature reveal" data-cat="agents">
+      <div class="project-top">
+        <p class="card-meta">TypeScript · Aug 2026 – present · solo founder</p>
+        <h3>Descry – a testing agent that reads the code</h3>
+        <p>
+          You say in plain English what to check. Descry reads the source, works out from a code graph what a
+          change can reach, watches the page, console, network and backend logs together, traces a failure to
+          the line responsible, and lists what it could not check.
+        </p>
+      </div>
+      <div class="project-foot">
+        <ul class="ticks">
+          <li>MCP server and CLI for coding agents, published to npm.</li>
+          <li>22 languages through one shared adapter interface. Benchmarked on 9 large open-source codebases.</li>
+        </ul>
+        <p class="chips"><span>TypeScript</span><span>Node.js</span><span>MCP</span><span>Tree-sitter</span><span>SQLite</span></p>
+        <p class="links"><a href="https://www.npmjs.com/package/@descryy/cli" target="_blank" rel="noopener noreferrer">npm <span aria-hidden="true">↗</span></a></p>
+      </div>
+    </article>
+
+    <article class="project reveal" data-cat="agents">
+      <div class="project-top">
+        <p class="card-meta">Autonomous agent</p>
+        <h3>Omni LeadGen</h3>
+        <p>
+          Finds companies hiring AI engineers, enriches decision-maker contacts and drafts personalised
+          outreach with Claude, with a review dashboard, rate-limited sending and reply tracking.
+          1,433 companies at about $0.002 per email.
+        </p>
+      </div>
+      <div class="project-foot">
+        <p class="chips"><span>Python</span><span>Flask</span><span>Claude API</span><span>Playwright</span><span>PostgreSQL</span></p>
+        <p class="links"><a href="https://github.com/harshrty/omni-leadgen" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></p>
+      </div>
+    </article>
+
+    <article class="project reveal" data-cat="fullstack backend">
+      <div class="project-top">
+        <p class="card-meta">Full-stack assignment</p>
+        <h3>SPLITO – shared expenses, safely imported</h3>
+        <p>
+          Tracks a flat with changing membership and mixed currencies. It imports a deliberately messy
+          spreadsheet by surfacing every anomaly and asking a human to approve each duplicate, deletion or
+          change instead of guessing. Includes requirement, decision and design docs.
+        </p>
+      </div>
+      <div class="project-foot">
+        <p class="chips"><span>Django</span><span>DRF</span><span>React</span><span>PostgreSQL</span></p>
+        <p class="links"><a href="https://github.com/harshrty/SPLITO" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></p>
+      </div>
+    </article>
+
+    <article class="project reveal" data-cat="agents">
+      <div class="project-top">
+        <p class="card-meta">Autonomous pipeline</p>
+        <h3>Job Sourcing Pipeline</h3>
+        <p>
+          Finds matching jobs across six sources, scores them with an AI gatekeeper, tailors a CV strategy,
+          drafts personalised LinkedIn messages and puts it all on a dashboard.
+        </p>
+      </div>
+      <div class="project-foot">
+        <p class="chips"><span>Python</span><span>Groq</span><span>Gemini</span></p>
+        <p class="links"><a href="https://github.com/harshrty/job-sourcing-pipeline" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></p>
+      </div>
+    </article>
+
+    <article class="project reveal" data-cat="fullstack">
+      <div class="project-top">
+        <p class="card-meta">MERN app · live</p>
+        <h3>Aura AI</h3>
+        <p>
+          A mental-wellness chat app with low-latency AI replies from Groq, JWT authentication and a mood
+          tracker that charts emotional trends over time.
+        </p>
+      </div>
+      <div class="project-foot">
+        <p class="chips"><span>React</span><span>Node.js</span><span>MongoDB</span><span>Groq</span><span>Tailwind</span></p>
+        <p class="links">
+          <a href="https://aura-ai-dun.vercel.app" target="_blank" rel="noopener noreferrer">Live demo <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/harshrty/AURA-AI" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+        </p>
+      </div>
+    </article>
+
+    <article class="project reveal" data-cat="data agents">
+      <div class="project-top">
+        <p class="card-meta">MLOps benchmark</p>
+        <h3>GreenGuard LLM Benchmark</h3>
+        <p>
+          Benchmarks Gemini 2.5 Flash on cost, latency and a simulated energy and carbon footprint across
+          three GPU profiles. FastAPI server, smart prompt routing and full tracing in Langfuse.
+        </p>
+      </div>
+      <div class="project-foot">
+        <p class="chips"><span>FastAPI</span><span>LiteLLM</span><span>Langfuse</span><span>Colab</span></p>
+        <p class="links"><a href="https://github.com/harshrty/GreenGuard-LLM-Benchmark-Energy-and-Carbon-Footprint-Analysis" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></p>
+      </div>
+    </article>
+
+    <article class="project reveal" data-cat="data">
+      <div class="project-top">
+        <p class="card-meta">Data engineering</p>
+        <h3>Chicago Crime Data Pipeline</h3>
+        <p>
+          A serverless pipeline on AWS: a Python script ingests open data into S3, Glue cleans and transforms
+          it, and Athena answers SQL questions on the result.
+        </p>
+      </div>
+      <div class="project-foot">
+        <p class="chips"><span>Python</span><span>S3</span><span>Glue</span><span>Athena</span></p>
+        <p class="links"><a href="https://github.com/harshrty/Glue-S3-Data-Pipeline" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></p>
+      </div>
+    </article>
+
+  </div>
+
+  <p class="more reveal">
+    More repositories, including coursework and data analysis, are on
+    <a class="text-link" href="https://github.com/harshrty?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>.
+  </p>
+</section>
+
+<section class="section wrap" id="experience">
+  <div class="section-head reveal">
+    <p class="kicker">Experience</p>
+    <h2>Where I've worked</h2>
+  </div>
+  <ol class="timeline">
+    <li class="timeline-item reveal">
+      <p class="when">Feb 2026 – present</p>
+      <div>
+        <h3>Associate AI Developer</h3>
+        <p class="card-meta">Omnithrive Technologies · Bengaluru, India</p>
+        <ul class="ticks">
+          <li>Work inside client systems to ship AI automation: document intake into a legacy ERP with no API, an AI bookkeeping SaaS on Odoo and a works-order intake agent for a UK client.</li>
+          <li>Own evals, tests and production hardening, from golden-set gating to exactly-once writes and human review.</li>
+          <li>Designed access control on AWS Cognito and moved a backend to ECS Fargate with CDK and gated CI/CD.</li>
+        </ul>
+      </div>
+    </li>
+    <li class="timeline-item reveal">
+      <p class="when">Aug 2026 – present</p>
+      <div>
+        <h3>Founder, Descry</h3>
+        <p class="card-meta">Solo · code-grounded testing agent</p>
+        <ul class="ticks">
+          <li>Built the code graph, MCP server and CLI, and published them to npm.</li>
+        </ul>
+      </div>
+    </li>
+    <li class="timeline-item reveal">
+      <p class="when">Jul – Aug 2026</p>
+      <div>
+        <h3>AI Engineer (Freelance)</h3>
+        <p class="card-meta">Outist · Sherpa AI travel-proposal platform · Remote</p>
+        <ul class="ticks">
+          <li>Built the agentic itinerary pipeline and the multi-tenant backend, and fixed generation failures at the connection-pool level.</li>
+        </ul>
+      </div>
+    </li>
+    <li class="timeline-item reveal">
+      <p class="when">2024 – 2025</p>
+      <div>
+        <h3>Software Engineering Intern, Data Systems</h3>
+        <p class="card-meta">Octane Control &amp; Instrumentation</p>
+        <ul class="ticks">
+          <li>Built a Python and Pandas ETL pipeline that validated and loaded 50K+ claim records into a central SQL reporting database.</li>
+        </ul>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<section class="section wrap" id="about">
+  <div class="about reveal">
+    <div class="about-copy">
+      <p class="kicker">About</p>
+      <h2>Engineer first, AI second.</h2>
+      <p>
+        I'm Harsh, an AI engineer from Bengaluru. I like the unglamorous half of AI work: the evals,
+        the idempotent writes, the tenant boundaries and the review queue for the input nobody can read.
+        That is what turns a demo into something a client leaves running.
+      </p>
+      <p>
+        That is also why forward deployed work suits me. I'm comfortable in someone else's stack, from a
+        legacy system with no API to a multi-tenant cloud backend. I start from the real inputs, put
+        a human in the loop where the input is unclear, and stay with the system until it runs on its own.
+      </p>
+      <p>
+        I studied Computer Science at BML Munjal University (2022–2026) and played for the university
+        cricket team, which won gold and took silver at an inter-university tournament.
+      </p>
+      <p class="muted">Currently building a retrieval pipeline over financial documents.</p>
+    </div>
+    <div class="skills">
+      <h3>Toolbox</h3>
+      <dl>
+        <div><dt>AI</dt><dd>LLMs, agentic workflows, MCP, LangGraph, LangChain, Claude and OpenAI APIs, structured outputs, function calling, RAG, pgvector, LLM evaluation, guardrails</dd></div>
+        <div><dt>Backend</dt><dd>FastAPI, Pydantic, AsyncIO, Node.js, NestJS, SQLAlchemy, REST, SSE, JWT, RBAC, multi-tenancy</dd></div>
+        <div><dt>Data</dt><dd>PostgreSQL, DynamoDB, Redis, MongoDB</dd></div>
+        <div><dt>Cloud</dt><dd>AWS (ECS Fargate, Lambda, S3, Bedrock, Cognito, CloudWatch, IAM, CDK), Docker, GitHub Actions</dd></div>
+        <div><dt>Frontend</dt><dd>React, Next.js, TypeScript, Tailwind CSS, Playwright, Pytest</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="cta wrap reveal" id="contact">
+  <div class="cta-inner">
+    <h2>Have a manual process that should be an agent?</h2>
+    <p>I'm open to Forward Deployed Engineer and AI Engineer roles, and to talking through hard problems. A short message is enough.</p>
+    <div class="cta-actions">
+      <a class="btn btn-paper" href="mailto:harshsingh1545@gmail.com">Email me <span aria-hidden="true">→</span></a>
+      <a class="btn btn-outline" href="https://linkedin.com/in/harshdacodes" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a class="btn btn-outline" href="https://github.com/harshrty" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <a class="logo" href="#top" aria-label="Back to top">
+      <span class="logo-main">Harsh</span>
+      <span class="logo-script">Singh</span>
+    </a>
+    <p class="footer-tag">AI agents and the backends that run them.</p>
+    <ul class="footer-links">
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#work">Client work</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="https://linkedin.com/in/harshdacodes" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+      <li><a href="https://github.com/harshrty" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+      <li><a href="https://github.com/Harsh-ops322" target="_blank" rel="noopener noreferrer">GitHub (security work)</a></li>
+    </ul>
+    <p class="footer-copy">© 2026 Harsh Singh · Bengaluru, India</p>
+  </div>
+</footer>
+
+<script src="assets/main.js" defer></script>
+</body>
+</html>
